@@ -1,11 +1,11 @@
 services:
   jupyter-service:
-    build: .
+    image: curuy/math3888:latest
     ports:
       - "8888:8888"
     volumes:
       # Please change the directory to where you want the notebooks to be saved to 
-      - /home/USER/MATH3888/:/notebooks
+      - /home/curuy/Desktop/project/math3888/test:/notebooks
     container_name: jupyter-notebook
     
     command: >
