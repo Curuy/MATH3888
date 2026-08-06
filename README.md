@@ -33,12 +33,12 @@ services:
     ports:
       - "8888:8888"
     volumes:
-      # Please change the directory to where you want the notebooks to be saved to
-      - /home/curuy/Desktop/project/math3888/test:/notebooks
-    container_name: jupyter-notebook
+      # Please change the directory to where you want the notebooks to be saved to 
+      - <PUT IN YOUR working directory here>:/notebooks
+    container_name: jupyter-lab
 
     command: >
-      jupyter notebook
+      jupyter lab
       --ip=0.0.0.0
       --port=8888
       --no-browser
