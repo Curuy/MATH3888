@@ -13,6 +13,7 @@ RUN pip install --no-cache-dir \
     scipy==1.10.0 \
     matplotlib==3.6.0 \
     pydstool \
+    pandas==1.4.0 \
     jupyter==1.1.1 \
     "setuptools<65" \
     matplotlib-inline==0.1.6
